@@ -1,5 +1,7 @@
 # MindLoop Weightspace Lab
 
+> **Research priority update (2026-11-28):** Owner-approved primary research direction is PX-51 Delta protocol-driven inference, incremental context management and deterministic validation for small local models without weight changes. Existing weight-space results remain intact as comparison evidence. Reported practical skill use is not yet a controlled efficiency benchmark. New weight-space experiments are secondary; existing automation is not changed by this documentation update.
+
 Public, reproducible research into **direct low-rank changes to small language models' output behavior**, including task-specific tool-use/routing adapters. The aim is to test weight-space programming on synthetic tasks before any deployment. This is **not** an OCR research repository.
 
 ## First real model result — 2026-11-23
